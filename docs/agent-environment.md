@@ -9,9 +9,10 @@ Use this as the Codex Cloud environment setup script:
 
 ```sh
 rustup toolchain install 1.95.0 --profile minimal --component clippy rustfmt
+cd saker
 cargo fetch --locked
-cargo check --workspace --all-targets
-cargo test --workspace --all-targets
+cargo check --all-targets
+cargo test --all-targets
 
 cd falco
 bun install --frozen-lockfile
@@ -25,10 +26,11 @@ same Rust version.
 ## Useful commands
 
 ```sh
+cd saker
 cargo fmt --all --check
-cargo clippy --workspace --all-targets -- -D warnings
-cargo test --workspace --all-targets
-cargo run -p saker
+cargo clippy --all-targets -- -D warnings
+cargo test --all-targets
+cargo run
 ```
 
 ```sh
