@@ -1,5 +1,5 @@
-import SearchExperience from "./search-experience";
+import SearchWorkspace from "@/components/search-workspace";
 
 export default function Home() {
-  return <SearchExperience />;
+  return <SearchWorkspace />;
 }
