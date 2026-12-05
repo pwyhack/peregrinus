@@ -1,0 +1,1004 @@
+[
+  {
+    "provider_key": "xfinity",
+    "display_name": "Xfinity",
+    "checkout_url": "https://www.xfinity.com/learn/internet-service",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "300 Mbps",
+        "service_type": "cable",
+        "downstream_mbps": 300,
+        "upstream_mbps": 100,
+        "monthly_price_usd": 45,
+        "promo_months": 60,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.xfinity.com/learn/internet-service",
+        "notes": [
+          "Five-year offer with autopay and paperless billing. Upload speed depends on the local network."
+        ]
+      },
+      {
+        "name": "500 Mbps",
+        "service_type": "cable",
+        "downstream_mbps": 500,
+        "upstream_mbps": 100,
+        "monthly_price_usd": 50,
+        "promo_months": 60,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.xfinity.com/learn/internet-service",
+        "notes": [
+          "Five-year offer with autopay and paperless billing. Upload speed depends on the local network."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "spectrum",
+    "display_name": "Spectrum",
+    "checkout_url": "https://www.spectrum.com/internet",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Internet Advantage",
+        "service_type": "cable",
+        "downstream_mbps": 100,
+        "upstream_mbps": 10,
+        "monthly_price_usd": 30,
+        "promo_months": 12,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://official.spectrum.com/internet/plans",
+        "notes": [
+          "Modem included. Advanced WiFi costs an additional $10 per month on this tier."
+        ]
+      },
+      {
+        "name": "Internet Premier",
+        "service_type": "cable",
+        "downstream_mbps": 500,
+        "upstream_mbps": 20,
+        "monthly_price_usd": 40,
+        "promo_months": 12,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://official.spectrum.com/internet/plans",
+        "notes": [
+          "Modem included. Advanced WiFi costs an additional $10 per month on this tier."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "att",
+    "display_name": "AT&T",
+    "checkout_url": "https://www.att.com/internet/fiber/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Internet 300",
+        "service_type": "fiber",
+        "downstream_mbps": 300,
+        "upstream_mbps": 300,
+        "monthly_price_usd": 35,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.att.com/local/fiber/california/mendocino",
+        "notes": [
+          "Mendocino, CA offer with eligible autopay and paperless billing."
+        ]
+      },
+      {
+        "name": "Internet 500",
+        "service_type": "fiber",
+        "downstream_mbps": 500,
+        "upstream_mbps": 500,
+        "monthly_price_usd": 50,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.att.com/local/fiber/california/mendocino",
+        "notes": [
+          "Mendocino, CA offer with eligible autopay and paperless billing."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "verizon",
+    "display_name": "Verizon",
+    "checkout_url": "https://www.verizon.com/home/internet/fios-fastest-internet/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Fios 300 Mbps",
+        "service_type": "fiber",
+        "downstream_mbps": 300,
+        "upstream_mbps": 300,
+        "monthly_price_usd": 30,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.verizon.com/home/internet/fios-fastest-internet/",
+        "notes": [
+          "Rate includes autopay and paperless billing. A $99 professional setup fee may apply."
+        ]
+      },
+      {
+        "name": "Fios 500 Mbps",
+        "service_type": "fiber",
+        "downstream_mbps": 500,
+        "upstream_mbps": 500,
+        "monthly_price_usd": 65,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.verizon.com/home/internet/fios-fastest-internet/",
+        "notes": [
+          "Rate includes autopay and paperless billing. A $99 professional setup fee may apply."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "tmobile",
+    "display_name": "T-Mobile",
+    "checkout_url": "https://www.t-mobile.com/home-internet/plans",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Rely Home Internet",
+        "service_type": "fixed_wireless",
+        "downstream_mbps": 354,
+        "upstream_mbps": 55,
+        "monthly_price_usd": 50,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.t-mobile.com/home-internet/plans",
+        "notes": [
+          "Standalone AutoPay rate. Speeds shown are the upper ends of typical 5G ranges."
+        ]
+      },
+      {
+        "name": "Amplified Home Internet",
+        "service_type": "fixed_wireless",
+        "downstream_mbps": 498,
+        "upstream_mbps": 55,
+        "monthly_price_usd": 60,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.t-mobile.com/home-internet/plans",
+        "notes": [
+          "Standalone AutoPay rate. Speeds shown are the upper ends of typical 5G ranges."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "cox",
+    "display_name": "Cox",
+    "checkout_url": "https://www.cox.com/residential/internet.html",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Go Even Faster",
+        "service_type": "cable",
+        "downstream_mbps": 500,
+        "upstream_mbps": 10,
+        "monthly_price_usd": 85,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": 1280,
+        "unlimited_data": false,
+        "contract_required": false,
+        "source_url": "https://www.cox.com/residential/mdu-community/quick-connect.html",
+        "notes": [
+          "Quick Connect apartment offer. Panoramic Wifi is included for two years. The standard monthly data allowance is 1.25 TB in metered markets."
+        ]
+      },
+      {
+        "name": "Go Super Fast",
+        "service_type": "cable",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 35,
+        "monthly_price_usd": 100,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": 1280,
+        "unlimited_data": false,
+        "contract_required": false,
+        "source_url": "https://www.cox.com/residential/mdu-community/quick-connect.html",
+        "notes": [
+          "Quick Connect apartment offer. Panoramic Wifi is included for two years. The standard monthly data allowance is 1.25 TB in metered markets."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "frontier",
+    "display_name": "Frontier",
+    "checkout_url": "https://frontier.com/shop/internet/fiber-internet",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Fiber 500",
+        "service_type": "fiber",
+        "downstream_mbps": 500,
+        "upstream_mbps": 500,
+        "monthly_price_usd": 54.99,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": null,
+        "source_url": "https://go.frontier.com/availability/tx",
+        "notes": [
+          "Texas reference offer. Verify discounts and any minimum term for promotional benefits."
+        ]
+      },
+      {
+        "name": "Fiber 1 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 1000,
+        "monthly_price_usd": 74.99,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": null,
+        "source_url": "https://go.frontier.com/availability/tx",
+        "notes": [
+          "Texas reference offer. Verify discounts and any minimum term for promotional benefits."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "optimum",
+    "display_name": "Optimum",
+    "checkout_url": "https://www.optimum.com/internet",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "300 Mbps Internet",
+        "service_type": "cable",
+        "downstream_mbps": 300,
+        "upstream_mbps": 20,
+        "monthly_price_usd": 35,
+        "promo_months": 12,
+        "equipment_fee_usd": null,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.optimum.com/internet",
+        "notes": [
+          "Cable tier with self-setup. Price includes eligible autopay and paperless billing."
+        ]
+      },
+      {
+        "name": "500 Mbps Internet",
+        "service_type": "cable",
+        "downstream_mbps": 500,
+        "upstream_mbps": 20,
+        "monthly_price_usd": 45,
+        "promo_months": 12,
+        "equipment_fee_usd": null,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.optimum.com/internet",
+        "notes": [
+          "Cable tier with self-setup. Price includes eligible autopay and paperless billing."
+        ]
+      },
+      {
+        "name": "1 Gig Fiber Internet",
+        "service_type": "fiber",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 1000,
+        "monthly_price_usd": 55,
+        "promo_months": 12,
+        "equipment_fee_usd": null,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.optimum.com/internet",
+        "notes": [
+          "Symmetric tier where fiber reaches the home. Autopay and paperless billing required for this rate."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "astound",
+    "display_name": "Astound Broadband",
+    "checkout_url": "https://www.astound.com/internet/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "1 Gig Internet",
+        "service_type": "cable",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 50,
+        "monthly_price_usd": 40,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.astound.com/boston/special-offers/",
+        "notes": [
+          "Boston cable offer. Whole-home WiFi is included when eligible."
+        ]
+      },
+      {
+        "name": "1.5 Gig Internet",
+        "service_type": "cable",
+        "downstream_mbps": 1500,
+        "upstream_mbps": 50,
+        "monthly_price_usd": 60,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.astound.com/boston/special-offers/",
+        "notes": [
+          "Boston cable offer. Whole-home WiFi is included when eligible."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "googlefiber",
+    "display_name": "Google Fiber",
+    "checkout_url": "https://fiber.google.com/internet/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Core 1 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 1000,
+        "monthly_price_usd": 70,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://fiber.google.com/internet/",
+        "notes": [
+          "Wired symmetric speed. Router and standard installation included."
+        ]
+      },
+      {
+        "name": "Home 3 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 3000,
+        "upstream_mbps": 3000,
+        "monthly_price_usd": 100,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://fiber.google.com/internet/",
+        "notes": [
+          "Wired symmetric speed. Router and standard installation included."
+        ]
+      },
+      {
+        "name": "Edge 8 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 8000,
+        "upstream_mbps": 8000,
+        "monthly_price_usd": 150,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://fiber.google.com/internet/",
+        "notes": [
+          "Wired symmetric speed. Router and standard installation included."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "quantum",
+    "display_name": "Quantum Fiber",
+    "checkout_url": "https://www.quantumfiber.com/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Simply Fiber Internet",
+        "service_type": "fiber",
+        "downstream_mbps": 200,
+        "upstream_mbps": 200,
+        "monthly_price_usd": 30,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.quantumfiber.com/",
+        "notes": [
+          "Available online to qualifying households with bank-account autopay."
+        ]
+      },
+      {
+        "name": "Fiber Gigabit",
+        "service_type": "fiber",
+        "downstream_mbps": 940,
+        "upstream_mbps": 940,
+        "monthly_price_usd": 50,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.quantumfiber.com/",
+        "notes": [
+          "New-customer offer with eligible autopay and paperless billing. Wired speeds vary by location."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "centurylink",
+    "display_name": "CenturyLink",
+    "checkout_url": "https://www.centurylink.com/home/internet.html",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Simply Unlimited Internet",
+        "service_type": "dsl",
+        "downstream_mbps": 100,
+        "upstream_mbps": 10,
+        "monthly_price_usd": 55,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.centurylink.com/internet/unlimited-internet-service.html",
+        "notes": [
+          "Up to 100 Mbps where the copper loop supports it. Verify upload speed and modem lease at checkout."
+        ]
+      },
+      {
+        "name": "Fiber Gigabit",
+        "service_type": "fiber",
+        "downstream_mbps": 940,
+        "upstream_mbps": 940,
+        "monthly_price_usd": 75,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.centurylink.com/fiber/fiber-in-my-area.html",
+        "notes": [
+          "Paperless billing required. Available in select fiber markets."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "brightspeed",
+    "display_name": "Brightspeed",
+    "checkout_url": "https://www.brightspeed.com/internet/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Fiber 500 Mbps",
+        "service_type": "fiber",
+        "downstream_mbps": 500,
+        "upstream_mbps": 500,
+        "monthly_price_usd": 39.99,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.brightspeed.com/local/ar/bentonville",
+        "notes": [
+          "Bentonville, AR rate with autopay and paperless billing."
+        ]
+      },
+      {
+        "name": "Fiber 1 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 940,
+        "upstream_mbps": 940,
+        "monthly_price_usd": 49.99,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.brightspeed.com/local/ar/bentonville",
+        "notes": [
+          "Bentonville, AR rate with autopay and paperless billing."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "earthlink",
+    "display_name": "EarthLink",
+    "checkout_url": "https://www.earthlink.net/internet/fiber-internet/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Fiber 300",
+        "service_type": "fiber",
+        "downstream_mbps": 300,
+        "upstream_mbps": 300,
+        "monthly_price_usd": 49.95,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": null,
+        "source_url": "https://www.earthlink.net/internet-near-me/michigan/detroit/",
+        "notes": [
+          "Detroit offer. Equipment, term and speeds depend on the access network at the address."
+        ]
+      },
+      {
+        "name": "Fiber 1 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 1000,
+        "monthly_price_usd": 74.95,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": null,
+        "source_url": "https://www.earthlink.net/internet-near-me/michigan/detroit/",
+        "notes": [
+          "Detroit offer. Equipment, term and speeds depend on the access network at the address."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "kinetic",
+    "display_name": "Kinetic",
+    "checkout_url": "https://www.gokinetic.com/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Fiber 300 Mbps",
+        "service_type": "fiber",
+        "downstream_mbps": 300,
+        "upstream_mbps": 300,
+        "monthly_price_usd": 39.99,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.gokinetic.com/locations/ky/lexington",
+        "notes": [
+          "Lexington, KY standalone offer with autopay."
+        ]
+      },
+      {
+        "name": "Fiber 1 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 1000,
+        "monthly_price_usd": 59.99,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.gokinetic.com/locations/ky/lexington",
+        "notes": [
+          "Lexington, KY standalone offer with autopay."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "mediacom",
+    "display_name": "Mediacom",
+    "checkout_url": "https://mediacomcable.com/internet/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Internet 300",
+        "service_type": "cable",
+        "downstream_mbps": 300,
+        "upstream_mbps": 20,
+        "monthly_price_usd": 30,
+        "promo_months": 24,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://mediacomcable.com/internet/xtream-hotspots",
+        "notes": [
+          "New-customer offer with unlimited usage. Upload speeds depend on network upgrades."
+        ]
+      },
+      {
+        "name": "Internet 1 Gig",
+        "service_type": "cable",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 50,
+        "monthly_price_usd": 50,
+        "promo_months": 36,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://mediacomcable.com/internet/xtream-hotspots",
+        "notes": [
+          "New-customer offer with unlimited usage. Upload speeds depend on network upgrades."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "metronet",
+    "display_name": "Metronet",
+    "checkout_url": "https://www.metronet.com/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "T-Mobile Fiber 1 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 1000,
+        "monthly_price_usd": 55,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.t-mobile.com/home-internet/fiber",
+        "notes": [
+          "New residential T-Mobile Fiber offer in participating Metronet markets. Legacy Metronet accounts have separate terms. AutoPay required."
+        ]
+      },
+      {
+        "name": "T-Mobile Fiber 5 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 5000,
+        "upstream_mbps": 5000,
+        "monthly_price_usd": 90,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.t-mobile.com/home-internet/fiber",
+        "notes": [
+          "New residential T-Mobile Fiber offer in participating Metronet markets. Legacy Metronet accounts have separate terms. AutoPay required."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "sparklight",
+    "display_name": "Sparklight",
+    "checkout_url": "https://www.sparklight.com/internet",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Internet 300",
+        "service_type": "cable",
+        "downstream_mbps": 300,
+        "upstream_mbps": 20,
+        "monthly_price_usd": 24.95,
+        "promo_months": 12,
+        "equipment_fee_usd": null,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.sparklight.com/locations/safford-az",
+        "notes": [
+          "Safford, AZ online offer. Standard installation included."
+        ]
+      },
+      {
+        "name": "Gig Internet",
+        "service_type": "cable",
+        "downstream_mbps": 940,
+        "upstream_mbps": 50,
+        "monthly_price_usd": 25,
+        "promo_months": 12,
+        "equipment_fee_usd": null,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.sparklight.com/locations/biloxi-ms",
+        "notes": [
+          "Biloxi, MS online offer. Standard installation included."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "wow",
+    "display_name": "WOW!",
+    "checkout_url": "https://www.wowway.com/internet",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Internet 300",
+        "service_type": "cable",
+        "downstream_mbps": 300,
+        "upstream_mbps": 20,
+        "monthly_price_usd": 30,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.wowway.com/wowinternetcompare",
+        "notes": [
+          "Rate with autopay. Check local upload speed and any optional price-lock charge."
+        ]
+      },
+      {
+        "name": "Internet 1 Gig",
+        "service_type": "cable",
+        "downstream_mbps": 1000,
+        "upstream_mbps": 50,
+        "monthly_price_usd": 50,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.wowway.com/wowinternetcompare",
+        "notes": [
+          "Rate with autopay. Check local upload speed and any optional price-lock charge."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "ziply",
+    "display_name": "Ziply Fiber",
+    "checkout_url": "https://ziplyfiber.com/internet",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Fiber 100/100",
+        "service_type": "fiber",
+        "downstream_mbps": 100,
+        "upstream_mbps": 100,
+        "monthly_price_usd": 35,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://ziplyfiber.com/internet",
+        "notes": [
+          "Select Northwest markets with paperless billing and bank or debit autopay."
+        ]
+      },
+      {
+        "name": "Fiber 5 Gig",
+        "service_type": "fiber",
+        "downstream_mbps": 5000,
+        "upstream_mbps": 5000,
+        "monthly_price_usd": 90,
+        "promo_months": null,
+        "equipment_fee_usd": 0,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://ziplyfiber.com/internet",
+        "notes": [
+          "Select Northwest markets with paperless billing and bank or debit autopay."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "starlink",
+    "display_name": "Starlink",
+    "checkout_url": "https://starlink.com/us/residential",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Residential 100 Mbps",
+        "service_type": "satellite",
+        "downstream_mbps": 100,
+        "upstream_mbps": 35,
+        "monthly_price_usd": 55,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://starlink.com/us-offer-2",
+        "notes": [
+          "Available in select cells. Upload speed shows the top of the typical range. Kit price and local fees depend on the service address."
+        ]
+      },
+      {
+        "name": "Residential 200 Mbps",
+        "service_type": "satellite",
+        "downstream_mbps": 200,
+        "upstream_mbps": 35,
+        "monthly_price_usd": 85,
+        "promo_months": null,
+        "equipment_fee_usd": null,
+        "install_fee_usd": null,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://starlink.com/us-offer-2",
+        "notes": [
+          "Available in select cells. Upload speed shows the top of the typical range. Kit price and local fees depend on the service address."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "hughesnet",
+    "display_name": "HughesNet",
+    "checkout_url": "https://www.hughesnet.com/consumer-plans-pricing",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Select",
+        "service_type": "satellite",
+        "downstream_mbps": 50,
+        "upstream_mbps": 5,
+        "monthly_price_usd": 54.99,
+        "promo_months": 12,
+        "equipment_fee_usd": 14.99,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": true,
+        "source_url": "https://www.hughesnet.com/sites/default/files/2024-03/F0017434911BL041024USSelec.pdf",
+        "notes": [
+          "100 GB of priority data followed by unlimited standard data. The lease option has a $99 setup fee and a 24-month term."
+        ]
+      },
+      {
+        "name": "Elite",
+        "service_type": "satellite",
+        "downstream_mbps": 100,
+        "upstream_mbps": 5,
+        "monthly_price_usd": 69.99,
+        "promo_months": 12,
+        "equipment_fee_usd": 14.99,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": true,
+        "source_url": "https://www.hughesnet.com/sites/default/files/2024-03/F0017434911BL041024USElite.pdf",
+        "notes": [
+          "200 GB of priority data followed by unlimited standard data. The lease option has a $99 setup fee and a 24-month term."
+        ]
+      }
+    ]
+  },
+  {
+    "provider_key": "viasat",
+    "display_name": "Viasat",
+    "checkout_url": "https://www.viasat.com/satellite-internet/",
+    "last_verified": "2026-12-05",
+    "plans": [
+      {
+        "name": "Essentials",
+        "service_type": "satellite",
+        "downstream_mbps": 80,
+        "upstream_mbps": 3,
+        "monthly_price_usd": 39.99,
+        "promo_months": 12,
+        "equipment_fee_usd": 15,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": true,
+        "source_url": "https://www.viasat.com/perspectives/satellite-internet/residential/new-viasat-internet-plans/",
+        "notes": [
+          "150 GB of high-speed data followed by unlimited standard data. Requires a 24-month term. Speeds depend on the serving beam.",
+          "Viasat lists an 80 Mbps baseline download speed and bursts up to 150 Mbps."
+        ]
+      },
+      {
+        "name": "Unleashed",
+        "service_type": "satellite",
+        "downstream_mbps": 80,
+        "upstream_mbps": 3,
+        "monthly_price_usd": 69.99,
+        "promo_months": 12,
+        "equipment_fee_usd": 15,
+        "install_fee_usd": 0,
+        "data_cap_gb": null,
+        "unlimited_data": true,
+        "contract_required": false,
+        "source_url": "https://www.viasat.com/perspectives/satellite-internet/residential/new-viasat-internet-plans/",
+        "notes": [
+          "Local speed tiers vary. Network congestion can affect heavy users.",
+          "Viasat lists an 80 Mbps baseline download speed and bursts up to 180 Mbps."
+        ]
+      }
+    ]
+  }
+]
